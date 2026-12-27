@@ -1,6 +1,6 @@
 {
-  "version": "90.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v90/LyricWall-v90.zip",
-  "sha256": "23cd0bed56dc0ac925db54df9b1f8e8ead6615792e0cc9c027497ac5c39778b6",
-  "notes": "LyricWall v90: v85 restored, idle removed."
+  "version": "91.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v91/LyricWall-v91.zip",
+  "sha256": "666d7997e68da8c4d1ad024a301792a09658075a9e39b7ebdc870813e2f44541",
+  "notes": "LyricWall v91: PC/phone sync."
 }
