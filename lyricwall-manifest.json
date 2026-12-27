@@ -1,6 +1,6 @@
 {
-  "version": "81.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v81/LyricWall-v81.zip",
-  "sha256": "ab1c7bb1a438b22d1915cb783cdb92e60a90e3d7b99f8a1cfa7293c11f79a828",
-  "notes": "LyricWall v81: Desktop background showing fix."
+  "version": "82.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v82/LyricWall-v82.zip",
+  "sha256": "4b7821a6c313d0199d600cb967fa07e2fff88997bab55b5dae1c853f722a0fe8",
+  "notes": "LyricWall v82: add/switch users, bigger chat."
 }
