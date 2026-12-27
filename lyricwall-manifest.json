@@ -1,6 +1,6 @@
 {
-  "version": "88.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v88/LyricWall-v88.zip",
-  "sha256": "ee943973243162a738b8de04524f4eab3535fc3a63fd837607a6b17039517476",
-  "notes": "LyricWall v88: auto-update fix."
+  "version": "89.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v89/LyricWall-v89.zip",
+  "sha256": "e4febd989f909d000727b7fd16ea6a6d164dfd2042789592ff093de88b27b4e7",
+  "notes": "LyricWall v89: clean desktop, Close Desktop + crash fix."
 }
