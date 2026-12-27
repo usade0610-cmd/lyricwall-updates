@@ -1,6 +1,6 @@
 {
-  "version": "82.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v82/LyricWall-v82.zip",
-  "sha256": "4b7821a6c313d0199d600cb967fa07e2fff88997bab55b5dae1c853f722a0fe8",
-  "notes": "LyricWall v82: add/switch users, bigger chat."
+  "version": "83.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v83/LyricWall-v83.zip",
+  "sha256": "e26a8381bdf45e6c66253671211b9e3df8622a71158cb946ce14dca46d4ced40",
+  "notes": "LyricWall v83: majestic desktop animations, auto-update fix, notifications toggle."
 }
