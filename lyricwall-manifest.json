@@ -1,6 +1,6 @@
 {
-  "version": "85.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v85/LyricWall-v85.zip",
-  "sha256": "aeec6b0077178497655c6a6e1c80f36feaaa6920b4c287c727ab45253d1649dd",
-  "notes": "LyricWall v85: shortcuts visible."
+  "version": "86.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v86/LyricWall-v86.zip",
+  "sha256": "973ca585f3766688551d34a6ef155b52758d51f02ec3f2f9d815c294d879f2c1",
+  "notes": "LyricWall v86: idle option removed."
 }
