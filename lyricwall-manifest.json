@@ -1,6 +1,6 @@
 {
-  "version": "87.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v87/LyricWall-v87.zip",
-  "sha256": "b78be499401eb50eddfd5cbebc6c3a25beebcb32f1f0a5f2c558e3fe9461c3e8",
-  "notes": "LyricWall v87: subtitle styles."
+  "version": "88.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v88/LyricWall-v88.zip",
+  "sha256": "ee943973243162a738b8de04524f4eab3535fc3a63fd837607a6b17039517476",
+  "notes": "LyricWall v88: auto-update fix."
 }
