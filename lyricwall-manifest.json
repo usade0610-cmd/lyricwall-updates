@@ -1,6 +1,6 @@
 {
-  "version": "83.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v83/LyricWall-v83.zip",
-  "sha256": "e26a8381bdf45e6c66253671211b9e3df8622a71158cb946ce14dca46d4ced40",
-  "notes": "LyricWall v83: majestic desktop animations, auto-update fix, notifications toggle."
+  "version": "84.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v84/LyricWall-v84.zip",
+  "sha256": "49c0102d2e4b0829d2289faae1f00a6c0bed62d8f46ee1625a49f577c00f2e75",
+  "notes": "LyricWall v84: Random + Big desktop animations, updater fix."
 }
