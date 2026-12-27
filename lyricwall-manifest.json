@@ -1,6 +1,6 @@
 {
-  "version": "78.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v78/LyricWall-v78.zip",
-  "sha256": "b4c6095a7597f3102b6a1fd443efea6b1c6fa9b54ae2aebffb02e9138b739430",
-  "notes": "LyricWall v78: desktop toggle + Close Desktop + chat groups."
+  "version": "81.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v81/LyricWall-v81.zip",
+  "sha256": "ab1c7bb1a438b22d1915cb783cdb92e60a90e3d7b99f8a1cfa7293c11f79a828",
+  "notes": "LyricWall v81: Desktop background showing fix."
 }
