@@ -1,6 +1,6 @@
 {
-  "version": "123.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v123/LyricWall-v123.zip",
-  "sha256": "d1c54e73de2aa255223d92f74c1a15c5b171d60acaa848f888a6ff9c082e7c7f",
-  "notes": "LyricWall v123 update."
+  "version": "125.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v125/LyricWall-v125.zip",
+  "sha256": "83518cf358bc9b635267477db052fc5bbab21459330223fb98a1250b86e4a23d",
+  "notes": "LyricWall v125 update."
 }
