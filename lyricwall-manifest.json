@@ -1,8 +1,8 @@
 {
-  "version": "211.0.0",
-  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v211/LyricWall-v211.zip",
-  "sha256": "a7ed0861567e74913242a483e04bd67ee46657fa634d6e86079ab9fc7b60c79d",
-  "notes": "LyricWall v211 update.",
+  "version": "212.0.0",
+  "url": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/v212/LyricWall-v212.zip",
+  "sha256": "d530a51430dbc953c751f101903875622b04a3f8662f9a4df1e4c4696a6b1c83",
+  "notes": "LyricWall v212 update.",
   "mobileVersion": "90.0.0",
   "mobileUrl": "https://github.com/usade0610-cmd/lyricwall-updates/releases/download/mobile-v90/LyricWall-Mobile-v90.apk",
   "mobileSha256": "57dc9bedb9dfb9394441f7f8124c001a5321af9c7a83be9888ac0d29d0840606"
